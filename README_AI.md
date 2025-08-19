@@ -25,7 +25,6 @@ app/                          # Main application directory (file-based routing)
 └── (tabs)/                  # Tab-based navigation group
     ├── _layout.tsx          # Tab layout configuration
     ├── index.tsx            # Home tab screen
-    └── explore.tsx          # Explore tab screen
 ```
 
 ### Components Architecture
